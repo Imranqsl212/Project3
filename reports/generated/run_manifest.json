@@ -1,0 +1,42 @@
+{
+  "created_at_utc": "2026-07-29T11:27:04.465929+00:00",
+  "parameters": {
+    "audit_seed": 20260729,
+    "audit_size": 30,
+    "extract_candidates": true,
+    "workers": 4
+  },
+  "parser_version": "1.0.0",
+  "pipeline_version": "1.0.0",
+  "result": {
+    "accepted": 964,
+    "events": 5643,
+    "input": 965,
+    "people": 526,
+    "quarantined": 1,
+    "status": "warn"
+  },
+  "runtime": {
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "datasets": "4.8.5",
+      "lxml": "6.1.1",
+      "matplotlib": "3.11.1",
+      "pandas": "2.3.3",
+      "pyarrow": "23.0.1"
+    },
+    "platform": "macOS-15.1.1-arm64-arm-64bit",
+    "python": "3.12.2"
+  },
+  "source": {
+    "dataset_id": "stanforddams/biglocal",
+    "limit": null,
+    "raw_fingerprint": "bfefb7b1dd318d6f",
+    "raw_rows": 965,
+    "reference_fingerprint": "282a32a7e77b698b",
+    "reference_rows": 965,
+    "revision": "4e9cd487de2b4781bc40b39a92295b0ee6827034",
+    "source": "huggingface",
+    "split": "train"
+  }
+}
